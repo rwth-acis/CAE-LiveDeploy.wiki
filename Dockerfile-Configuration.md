@@ -1,0 +1,16 @@
+# Setting up the correct URLs
+
+Within the Dockerfile several environment variables which are used in the later CMD operation are set.
+Among others, the Url to Jenkins and the Url/Ip of the machine on which the Docker container will be running are set.
+These variables needs to be configure with respect to your network configuration. Therefore, replace the
+JENKINS_URL and DOCKER_URL in the Dockerfile.
+
+For example:
+
+```
+[...]
+# Urls
+ENV JENKINS_URL http://192.168.2.101:8000
+ENV DOCKER_URL http://192.168.2.101
+[...]
+```
