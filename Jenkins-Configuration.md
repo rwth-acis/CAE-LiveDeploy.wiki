@@ -58,3 +58,21 @@ docker ps -a | grep cae-deployment | grep -o "^[a-z0-9]*" | xargs --no-run-if-em
 (cd PATH_TO_THE_DOCKERFILE && docker build -t cae-deployment .)
 docker run -p 8087:8087 -p 8086:8086 -d cae-deployment
 ```
+
+### Change Used Urls
+
+If you want to change the Url of Jenkins from which a Docker container is fetching the built application, you can change the run command the following. For example, if you want to use the Url "http://myjenkins.de:8000"
+you need to inject the environment variable "JENKINS_URL":
+
+```
+docker run -e "JENKINS_URL=http://myjenkins.de:8000" -p 8087:8087 -p 8086:8086 -d cae-deployment
+```
+
+Or, if you want to change the Url of the machine on which the Docker container is running, you can inject it by:
+This Url will be used in the widgets. Please note, that you must not use a port in the Url.
+
+```
+docker run -e "DOCKER_URL=http://mydocker.de" -p 8087:8087 -p 8086:8086 -d cae-deployment
+```
+
+Alternatively, you could also change the environment variables directly in the Dockerfile. See [[Dockerfile Configuration|Dockerfile-Configuration]].
