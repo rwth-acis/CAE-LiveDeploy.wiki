@@ -68,11 +68,11 @@ you need to inject the environment variable "JENKINS_URL":
 docker run -e "JENKINS_URL=http://myjenkins.de:8000" -p 8087:8087 -p 8086:8086 -d cae-deployment
 ```
 
-Or, if you want to change the Url of the machine on which the Docker container is running, you can inject it by:
-This Url will be used in the widgets. Please note, that you must not use a port in the Url.
+Or, if you want to change the Url of the machine on which the Docker container is running and which is used in the deployed widget, you can inject it by:
 
 ```
 docker run -e "DOCKER_URL=http://mydocker.de" -p 8087:8087 -p 8086:8086 -d cae-deployment
 ```
+Please note, that you must not use a port in this Url.
 
 Alternatively, you could also change the environment variables directly in the Dockerfile. See [[Dockerfile Configuration|Dockerfile-Configuration]].
