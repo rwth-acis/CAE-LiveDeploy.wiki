@@ -1,4 +1,6 @@
 # Setting up the correct URLs
+**Note:** Instead of change the environment variables directly in the Dockerfile, you can also overwrite
+them by extending the Docker run command in the Docker Job. See the corresponding section on the [[Jenkins Configuration Wiki page|Jenkins-Configuration#change-used-urls]]
 
 Within the Dockerfile several environment variables which are used in the later CMD operation are set.
 Among others, the Url to Jenkins and the Url/Ip of the machine on which the Docker container will be running are set.
