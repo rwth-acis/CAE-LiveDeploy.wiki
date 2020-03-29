@@ -1,3 +1,5 @@
+**This repo is discontinued currently, further information can be found in [here](https://github.com/rwth-acis/CAE-LiveDeploy).**
+
 # Setting up the correct URLs
 **Note:** Instead of change the environment variables directly in the Dockerfile, you can also overwrite
 them by extending the Docker run command in the Docker Job. See the corresponding section on the [[Jenkins Configuration Wiki page|Jenkins-Configuration#change-used-urls]]
