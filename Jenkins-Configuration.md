@@ -1,3 +1,5 @@
+**This repo is discontinued currently, further information can be found in [here](https://github.com/rwth-acis/CAE-LiveDeploy).**
+
 # Jobs Configuration
 
 On this page the configuration for the two needed jobs in Jenkins is described.
